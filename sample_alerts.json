@@ -1,0 +1,12 @@
+[
+  {"id": "ALT-1001", "timestamp": "2026-12-04T02:14:10Z", "source_ip": "185.220.101.45", "dest_host": "srv-linux-01", "user": "root", "event_type": "ssh_failed_login", "port": 22, "bytes_out": 0},
+  {"id": "ALT-1002", "timestamp": "2026-12-04T02:14:15Z", "source_ip": "185.220.101.45", "dest_host": "srv-linux-01", "user": "root", "event_type": "ssh_failed_login", "port": 22, "bytes_out": 0},
+  {"id": "ALT-1003", "timestamp": "2026-12-04T02:14:21Z", "source_ip": "185.220.101.45", "dest_host": "srv-linux-01", "user": "admin", "event_type": "ssh_failed_login", "port": 22, "bytes_out": 0},
+  {"id": "ALT-1004", "timestamp": "2026-12-04T02:14:29Z", "source_ip": "185.220.101.45", "dest_host": "srv-linux-01", "user": "ubuntu", "event_type": "ssh_failed_login", "port": 22, "bytes_out": 0},
+  {"id": "ALT-1005", "timestamp": "2026-12-04T02:14:35Z", "source_ip": "185.220.101.45", "dest_host": "srv-linux-01", "user": "root", "event_type": "ssh_failed_login", "port": 22, "bytes_out": 0},
+  {"id": "ALT-1006", "timestamp": "2026-12-04T02:15:02Z", "source_ip": "185.220.101.45", "dest_host": "srv-linux-01", "user": "admin", "event_type": "ssh_login_success", "port": 22, "bytes_out": 1200},
+  {"id": "ALT-1007", "timestamp": "2026-12-04T03:40:12Z", "source_ip": "10.10.5.99", "dest_host": "srv-web-02", "user": "nessus_svc", "event_type": "port_scan", "port": 443, "bytes_out": 500},
+  {"id": "ALT-1008", "timestamp": "2026-12-04T04:12:00Z", "source_ip": "192.168.1.44", "dest_host": "198.51.100.77", "user": "j.perez", "event_type": "outbound_transfer", "port": 8443, "bytes_out": 850000000},
+  {"id": "ALT-1009", "timestamp": "2026-12-04T10:05:11Z", "source_ip": "192.168.1.15", "dest_host": "dc-01", "user": "m.lopez", "event_type": "login_success", "port": 389, "bytes_out": 400},
+  {"id": "ALT-1010", "timestamp": "2026-12-04T11:20:45Z", "source_ip": "192.168.1.22", "dest_host": "srv-db-01", "user": "db_backup", "event_type": "ssh_failed_login", "port": 22, "bytes_out": 0}
+]
